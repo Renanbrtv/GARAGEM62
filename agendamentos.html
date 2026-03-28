@@ -1,0 +1,36 @@
+<main class="agendamento-container">
+  <section class="agendamento-box">
+    <h1>Agendar horário</h1>
+ 
+    <p>Preencha os dados abaixo para solicitar seu agendamento.</p>
+      <link rel="stylesheet" href="style.css">
+
+    <form action="salvar.php" method="POST" class="form-agendamento">
+    <label for="Nome">Nome</label>
+    <input type="text" name="nome" placeholder="Nome" required>
+      <label for="telefone">TELEFONE</label>
+      <input type="tel" id="telefone" name="telefone" placeholder="(62) 99999-9999" required>
+
+      <label for="data">DATA</label>
+      <input type="date" id="data" name="data" required>
+
+      <label for="hora">Horário disponível</label>
+      <select id="hora" name="hora" required>
+        <option value="">Selecione um horário</option>
+        <option value="08:00:00">08:00</option>
+        <option value="09:00:00">09:00</option>
+        <option value="10:00:00">10:00</option>
+         <option value="10:00:00">10:00</option>
+        <option value="11:00:00">11:00</option>
+        <option value="12:00:00">12:00</option>
+        <option value="13:00:00">13:00</option>
+        <option value="14:00:00">14:00</option>
+        <option value="15:00:00">15:00</option>
+        <option value="16:00:00">16:00</option>
+        <option value="17:00:00">17:00</option>
+      </select>
+
+      <button type="submit">AGENDAR</button>
+    </form>
+  </section>
+</main>
